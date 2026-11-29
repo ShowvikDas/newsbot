@@ -2,7 +2,7 @@ name: Daily Prothom Alo digest
 
 on:
   schedule:
-    - cron: "0 2 * * *"   # 2:00 UTC = 8:00 AM Bangladesh time
+    - cron: "17 2 * * *"   # 2:00 UTC = 8:00 AM Bangladesh time
   workflow_dispatch:        # lets you run it manually from the Actions tab
 
 jobs:
